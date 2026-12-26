@@ -42,6 +42,7 @@ import CardsFlashListFixture from "~/screens/fixtures/cards-flashlist";
 import CardsFlatListFixture from "~/screens/fixtures/cards-flatlist";
 import CardsNoRecycleFixture from "~/screens/fixtures/cards-no-recycle";
 import ChatExampleFixture from "~/screens/fixtures/chat-example";
+import ChatFlingInsetFixture from "~/screens/fixtures/chat-fling-inset";
 import ChatInfiniteFixture from "~/screens/fixtures/chat-infinite";
 import ChatKeyboardFixture from "~/screens/fixtures/chat-keyboard";
 import ChatKeyboardBigFixture from "~/screens/fixtures/chat-keyboard-big";
@@ -67,6 +68,7 @@ import InitialScrollIndexFixture from "~/screens/fixtures/initial-scroll-index";
 import InitialScrollIndexFreeHeightFixture from "~/screens/fixtures/initial-scroll-index-free-height";
 import InitialScrollIndexKeyedFixture from "~/screens/fixtures/initial-scroll-index-keyed";
 import InitialScrollStartAtTheEndFixture from "~/screens/fixtures/initial-scroll-start-at-the-end";
+import InsetAdjustmentFixture from "~/screens/fixtures/inset-adjustment";
 import KeyboardViewabilityFixture from "~/screens/fixtures/keyboard-viewability";
 import LargeListRenderTimeFixture from "~/screens/fixtures/large-list-render-time";
 import LayoutAnimationFixture from "~/screens/fixtures/layout-animation";
@@ -425,6 +427,24 @@ export const FIXTURE_ROUTES: FixtureRouteDefinition[] = [
         kind: "fixture",
         slug: "chat-keyboard-big",
         title: "Chat Keyboard Big",
+    },
+    {
+        component: InsetAdjustmentFixture,
+        description: "The first row should start below the translucent header on iOS.",
+        groupKey: "scroll",
+        groupTitle: "Scroll & Position",
+        kind: "fixture",
+        slug: "inset-adjustment",
+        title: "Inset Adjustment",
+    },
+    {
+        component: ChatFlingInsetFixture,
+        description: "Paged chat with an end inset. Shows JS and UI frame rates after each flick.",
+        groupKey: "chat",
+        groupTitle: "Chat & Keyboard",
+        kind: "fixture",
+        slug: "chat-fling-inset",
+        title: "Chat Fling Inset",
     },
     {
         component: ChatKeyboardSingleMessageFixture,
