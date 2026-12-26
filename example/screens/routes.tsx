@@ -46,6 +46,7 @@ import ChatFlingInsetFixture from "~/screens/fixtures/chat-fling-inset";
 import ChatInfiniteFixture from "~/screens/fixtures/chat-infinite";
 import ChatKeyboardFixture from "~/screens/fixtures/chat-keyboard";
 import ChatKeyboardBigFixture from "~/screens/fixtures/chat-keyboard-big";
+import ChatKeyboardFlexGrowFixture from "~/screens/fixtures/chat-keyboard-flex-grow";
 import ChatKeyboardSingleMessageFixture from "~/screens/fixtures/chat-keyboard-single-message";
 import ChatResizeOuterFixture from "~/screens/fixtures/chat-resize-outer";
 import ColumnsFixture from "~/screens/fixtures/columns";
@@ -436,6 +437,15 @@ export const FIXTURE_ROUTES: FixtureRouteDefinition[] = [
         kind: "fixture",
         slug: "inset-adjustment",
         title: "Inset Adjustment",
+    },
+    {
+        component: ChatKeyboardFlexGrowFixture,
+        description: "Opening the keyboard should lift the three messages once, to just above the composer.",
+        groupKey: "chat",
+        groupTitle: "Chat",
+        kind: "fixture",
+        slug: "chat-keyboard-flex-grow",
+        title: "Chat Keyboard Flex Grow",
     },
     {
         component: ChatFlingInsetFixture,
